@@ -1,0 +1,21 @@
+{
+  "name": "soc-data",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "eslint .",
+    "build": "node build.mjs",
+    "build-csv": "json2csv items.json -o items.csv"
+  },
+  "author": "",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@mrodrig/json-2-csv-cli": "^5.5.9",
+    "eslint": "^9.36.0"
+  },
+  "private": true
+}
